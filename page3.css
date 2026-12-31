@@ -1,3 +1,7 @@
 body{
-    background-image: url("images/page3.jpeg")
+    background-image: url(images/page3.jpeg);
+            background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
 }
